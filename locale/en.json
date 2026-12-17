@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Subagent model display",
+    "description": "Lets you pick a dedicated model and reasoning effort for subagents from the composer model menu, and shows the model a subagent session runs on.",
+    "detail": "docs/DETAIL.md"
+  }
+}
